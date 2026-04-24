@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="All rights reserved"
+
+[[mixins]]
+    config = "blockwardens.mixins.json"
+
+[[mods]]
+modId="blockwardens"
+version="${mod_version}"
+displayName="One Warden for each Ancient City"
+credits="Programmed by Shoqapik12 & Art by I'm Ras"
+authors="PreciseModpacker"
+description="Once the Warden is defeated it will not appear again in that same Ancient City."
+
+[[dependencies.blockwardens]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blockwardens]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fr.shoqapik.blockwardens.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SculkShriekerBlockEntityMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
